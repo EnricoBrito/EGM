@@ -1,0 +1,32 @@
+[
+  {
+    "step": "01",
+    "title": "Primeira conversa",
+    "text": "A gente entende como a sua empresa funciona hoje e o que está travando."
+  },
+  {
+    "step": "02",
+    "title": "Proposta",
+    "text": "Você recebe por escrito o que vai ser feito, o prazo e o investimento. Sem letra miúda."
+  },
+  {
+    "step": "03",
+    "title": "Planejamento",
+    "text": "Desenhamos tudo antes de começar, pra não ter surpresa no meio do caminho."
+  },
+  {
+    "step": "04",
+    "title": "Criação",
+    "text": "Trabalhamos em etapas curtas. Toda semana você vê o que já está pronto."
+  },
+  {
+    "step": "05",
+    "title": "Testes",
+    "text": "Testamos com a sua equipe, no dia a dia de verdade, antes de liberar."
+  },
+  {
+    "step": "06",
+    "title": "Entrega e suporte",
+    "text": "Tudo funcionando, equipe treinada e a gente por perto sempre que precisar."
+  }
+]

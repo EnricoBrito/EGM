@@ -1,0 +1,50 @@
+[
+  {
+    "id": "trafego",
+    "name": "Tráfego Pago",
+    "tagline": "Anúncios no Facebook, Instagram e Google, cuidados de perto.",
+    "detail": "A gente cuida de tudo: pra quem o anúncio aparece, as imagens e textos, e os ajustes toda semana. Você não precisa aprender a mexer em nenhuma plataforma, só recebe um relatório simples mostrando quanto voltou pra cada real investido. O dinheiro dos anúncios é você que define e paga direto pro Facebook ou pro Google; a nossa parte é cuidar das campanhas.",
+    "includes": [
+      "Montagem das campanhas",
+      "Imagens, textos e público certo",
+      "Ajustes toda semana",
+      "Relatório de resultado"
+    ]
+  },
+  {
+    "id": "site",
+    "name": "Site",
+    "tagline": "Sua empresa bem apresentada na internet, sem modelo pronto.",
+    "detail": "Site da empresa, página de vendas ou página pro cliente montar o produto do jeito dele. Tudo feito do zero, então abre rápido, não fica igual ao de todo mundo e pode crescer depois sem limitação.",
+    "includes": [
+      "Visual feito pra sua marca",
+      "Rápido e fácil de usar no celular",
+      "Endereço (domínio) e site no ar",
+      "Ajustes pra aparecer no Google"
+    ]
+  },
+  {
+    "id": "sistema",
+    "name": "Sistema",
+    "tagline": "Programas e aplicativos feitos pra rotina da sua empresa.",
+    "detail": "A gente cria o sistema em cima de como a sua empresa já trabalha: cadastro de clientes, agenda, estoque, vendas, o que fizer sentido pra você. Pode ser um painel no computador ou um aplicativo no celular da equipe, como o que fizemos pra concessionárias. Seus dados ficam guardados com segurança, e cada pessoa da equipe vê só o que precisa.",
+    "includes": [
+      "Conversa pra entender a sua rotina",
+      "Painel no computador ou aplicativo no celular",
+      "Dados guardados com segurança",
+      "Suporte e ajustes depois da entrega"
+    ]
+  },
+  {
+    "id": "bot",
+    "name": "Bot + IA",
+    "tagline": "Atendimento automático no WhatsApp, 24 horas por dia.",
+    "detail": "Um atendente virtual com inteligência artificial que conversa de verdade: entende o que o cliente quer, tira dúvidas, indica o produto certo e até fecha o pedido, a qualquer hora, falando do jeito da sua marca. Quando a conversa precisa de uma pessoa, ele passa pra sua equipe na hora certa.",
+    "includes": [
+      "Conversa montada pra sua empresa",
+      "Ligado ao seu catálogo, estoque e pagamento",
+      "Passa pra um atendente quando precisa",
+      "Ajustes contínuos no jeito de responder"
+    ]
+  }
+]
